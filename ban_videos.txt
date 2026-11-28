@@ -218,20 +218,6 @@
 
 
 
-
-||*.facebook.com^$important
-
-
-#在ai时代完全落伍的垃圾
-||*.jetbrains.com^$important
-||*.jetbrains.com.cn^$important
-
-
-
-
-
-
-
 ||*.spotify.com^$important
 ||*.spotifycdn.com^$important
 ||*.scdn.co^$important
