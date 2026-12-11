@@ -38,8 +38,8 @@
 ||*.in-addr.arpa^$important
 ||*.ip6.arpa^$important
 ||*.ip4.arpa^$important
-||settings-win.data.microsoft.com^$important
-||*.events.data.microsoft.com^$important
+||settings-win.data.soft.com^$important
+||*.events.data.soft.com^$important
 ||events.gfe.nvidia.com^$important
 ||*.push.dbankcloud.*^$important
 ||grs.hihonorcloud.*^$important
@@ -147,8 +147,6 @@
 ||dnsrr9.wym*.com^
 ||dnsxyc.wym*.com^
 ||alidns.aliyuncs.com^
-# windows更新屏蔽(请求过于频繁直接拉黑)
-||*.update.microsoft.com^$important
 # 没有使用其任何产品却意外发现在偷跑
 ||applog.uc.cn^$important
 ||yunxindns.com^$important
