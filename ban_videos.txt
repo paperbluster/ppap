@@ -247,7 +247,4 @@
 ||*.windows.com^$important
 ||*.ero-labs.*^$important
 
-
-#微软病毒库更新
-||definitionupdates.microsoft.com^$important
 @@||login.docker.com^$important
