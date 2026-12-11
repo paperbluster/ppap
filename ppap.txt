@@ -176,7 +176,7 @@
 ||*.getui.*^
 ||*.gepush.*^
 ||*.igexin.*^
-||*.windowsupdate.com^
+
 ||collector.github.com^
 ||m.qpic.cn^
 @@||d.skk.moe^
