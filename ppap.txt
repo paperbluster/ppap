@@ -26,7 +26,7 @@
 ||id6.me^$important
 ||sapphire.bingviz.com^$important
 ||app-measurement.com^$important
-||*.msftncsi.com^$important
+
 ||installer-drcn.hispace.hihonorcloud.*^$important
 ||logservice-drcn.dt.hihonorcloud.*^$important
 ||logservice1.dbankcloud.*^$important
