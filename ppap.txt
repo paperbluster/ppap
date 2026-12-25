@@ -428,3 +428,4 @@
 #妥协
 @@||*.dbankcloud.*^$important
 @@||httpdns.c.cdnhwc2.com^$important
+@@||www.jetbrains.com^$important
